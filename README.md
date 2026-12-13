@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**csedits-hub/csedits-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# CS EDITS
 
-Here are some ideas to get you started:
+**Website Development • Video Editing • Digital Solutions**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About CS Edits
+
+We build modern websites and create engaging video content for brands, businesses and creators.
+
+## Our Services
+
+- Custom Website Development
+- Professional Video Editing
+- YouTube Videos & Shorts
+- Business Websites & Digital Solutions
+
+## Visit Our Website
+
+🌐 **[csedits.com](https://csedits.com)**
